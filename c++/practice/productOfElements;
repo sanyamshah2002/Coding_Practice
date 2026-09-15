@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int arr[100]; // 100 size ka array banaya
+    unsigned long long product=1;
+
+    // Loop to insert numbers 1 to 100
+    for (int i = 0; i < 100; i++) {
+        arr[i] = i+1 ;  // i starts from 0, so we add 1
+    }
+
+    // Print the array to check
+    for (int i = 0; i <100; i++) {
+        cout << arr[i] << " ";
+        product=product*arr[i];
+
+    }
+    cout<<product<<endl;
+
+    return 0;
+}

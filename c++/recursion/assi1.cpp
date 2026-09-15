@@ -1,0 +1,24 @@
+#include<iostream>
+using namespace std;
+void print(int n,int i)
+{
+    if(i>n)
+    {
+        return;
+    }
+    cout<<i<<" ";
+    print(n,i+1);
+    if(i>1)
+    {
+    cout<<i-1<<" ";
+    }
+}
+int main()
+{
+    int n,i=1;
+    cout<<"enter value of n";
+    cin>>n;
+
+    print(n,i);
+
+}

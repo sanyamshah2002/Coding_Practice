@@ -1,0 +1,8 @@
+a=input("enter the value of a")
+b=input("enter the value of b")
+sum=int(a)+int(b)
+sub=int (a)-int(b)
+division=int (a)/int(b)
+multiplication=int(a)*int(b)
+power=int (a)**int(b)
+print(sum,sub,division,multiplication,power)
